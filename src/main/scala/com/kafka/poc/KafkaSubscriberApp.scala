@@ -6,7 +6,7 @@ import org.apache.kafka.clients.consumer.KafkaConsumer
 
 import java.time.Duration
 import scala.collection.JavaConverters._
-object KafkaConsumerSubscribeApp extends App {
+object KafkaSubscriberApp extends App {
 
   val props:Properties = new Properties()
   props.put("group.id", "test")
